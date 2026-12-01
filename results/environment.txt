@@ -1,0 +1,16 @@
+UTC start: 2026-12-01T09:41:49Z
+OS: Linux codespaces-ee2d9c 6.8.0-1070-azure #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+CPU:  AMD EPYC 7763 64-Core Processor
+Compiler: cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Compiler target: x86_64-linux-gnu
+C standard: -std=c17
+Optimization and warnings: -O2 -Wall -Wextra -Wpedantic
+Timing counter instrumentation: disabled
+Counter build: -DDNA_SEARCH_COUNT_OPS -DDNA_BENCH_COUNTERS
+Reproduction command: make experiment
+Summarizer: Python 3.14.2
+Seeds: 20261201, 20261213, 20261229, 20270107, 20270119
+Basic timing rows: 4050; separate near-miss timing rows: 1350
+Each repeated AT / near-miss sequence is identical across the five seed labels.
+Measurement: preprocessing and search; excludes validation, input generation, result allocation, CSV output, and correctness checks; result-position writes remain timed.
+UTC completion: 2026-12-01T09:42:09Z
